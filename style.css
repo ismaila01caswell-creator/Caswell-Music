@@ -1,0 +1,109 @@
+.titre-section {
+    text-align: center;
+     color: #ffffff;
+    font-weight: 800;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+.section1 {
+  display: flex;             
+  flex-wrap: wrap;             
+  justify-content: center;   
+    gap: 25px;                 
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;             
+}
+.card {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Rend l'animation fluide */
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+@media (max-width: 576px) {
+    .card {
+        width: 100% !important;
+ }
+ body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+body {
+background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('asset/fond6.jpg');
+background-size: 100% auto;    
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.produits > p {
+    color: #f1f5f9;
+    text-align: center;
+    font-weight: 500;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+    margin-bottom: 30px;
+}
+.section1 .card-img-top {
+    background-color: #f1f5f9; /
+    padding: 8px;
+}
+.section1 .card .btn,
+.mon-footer .btn {
+    background-color: #1f2937 !important; 
+    border-color: #1f2937 !important;     
+    color: #ffffff !important;             
+    font-weight: 600;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+body {
+    background-color: #111111; /* Sécurité : si une marge apparaît, elle sera noire et non grise */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('asset/fond 1.jpg');
+    
+    background-size: cover;         /* Étire l'image pour couvrir 100 % de la hauteur ET de la largeur */
+    background-position: center;    /* Centre la photo proprement */
+    background-repeat: no-repeat;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain; /* garde toute l'instrument visible sans couper */
+    padding: 10px;
+    background-color: #ffffff;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-body .btn-ajouter-panier {
+    margin-top: auto;
+    align-self: flex-start;
+}
